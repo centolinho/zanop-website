@@ -1,17 +1,24 @@
 const team = [
   {
-    name: "Chirag Ruhil",
-    role: "Head of Talent & Frontend Developer",
-    bio: "Recruits people and codes our website.",
-    avatar: "https://avatars.githubusercontent.com/u/314662218?s=96&v=4",
-    avatarAlt: "Portrait of Chirag",
-  },
-  {
     name: "Adam Naji",
     role: "Frontend Developer & Backend Developer",
     bio: "Codes our front and back.",
     avatar: "https://avatars.githubusercontent.com/u/110662505?s=96&v=4",
     avatarAlt: "Portrait of Adam",
+  },
+  {
+    name: "Centolinho",
+    role: "FullStack Project Manager and Developer",
+    bio: "Manages projects and develops applications.",
+    avatar: "https://avatars.githubusercontent.com/u/70218002?v=4",
+    avatarAlt: "Portrait of Centolinho",
+  },
+  {
+    name: "Chirag Ruhil",
+    role: "Head of Talent & Frontend Developer",
+    bio: "Recruits people and codes our website.",
+    avatar: "https://avatars.githubusercontent.com/u/314662218?s=96&v=4",
+    avatarAlt: "Portrait of Chirag",
   },
   {
     name: "Gian",
@@ -33,13 +40,6 @@ const team = [
     bio: "Develops our kernel.",
     avatar: "https://avatars.githubusercontent.com/u/135178228?s=96&v=4",
     avatarAlt: "Portrait of Greenvill",
-  },
-  {
-    name: "Morimura",
-    role: "Kernel Developer",
-    bio: "Develops our kernel.",
-    avatar: "https://avatars.githubusercontent.com/u/217427055?v=4",
-    avatarAlt: "Portrait of Morimura",
   },
   {
     name: "Hashes",
